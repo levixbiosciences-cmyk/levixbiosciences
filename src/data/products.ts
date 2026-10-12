@@ -203,7 +203,7 @@ export const products: Product[] = [
     deliveryTechnology: 'Dual Neuro-Targeted Bio-Matrix System',
     image: synoviaPlusImg,
     featured: true,
-    price: 399,
+    price: 349,
     mrp: 499,
     scientificRationale: 'Synovia-Plus™ operates on a dual-mechanism paradigm for peripheral and central neuropathies: structural neuro-regeneration and neuro-inflammatory downregulation. Peripheral axonal regeneration and myelin sheath reconstruction are fundamentally rate-limited by the availability of pyrimidine nucleotides; Cytidine Monophosphate (CMP) and Uridine Monophosphate (UMP) provide critical biochemical substrates for the Kennedy pathway, directly fueling the synthesis of membrane phosphatidylcholine, phosphatidylethanolamine, and Schwann cell myelin sheaths. Simultaneously, chronic neuropathic pain and nerve degradation are perpetuated by microglial and mast cell hyperactivation. Palmitoylethanolamide (PEA), an endogenous bioactive lipid acting via nuclear PPAR-α receptors, downregulates neuroinflammatory cytokine release, stabilizes mast cell degranulation, and dampens spinal nociceptive transmission. Luteolin and Curcumin provide synergistic lipophilic bioflavonoid protection, suppressing NF-κB transcription and shielding regenerating axonal membranes from microvascular oxidative degradation.',
     mechanismOfAction: 'Downregulates mast cell and microglial hyperactivation via PPAR-alpha agonism; provides rate-limiting pyrimidine precursors (CMP & UMP) for axonal membrane phosphatides and myelin sheath regeneration; suppresses NF-κB and neuroinflammatory cytokine signaling cascades (TNF-α, IL-1β); modulates central sensitization and neuropathic nociceptive signaling at spinal cord and cortical levels.',

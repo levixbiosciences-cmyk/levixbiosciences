@@ -264,7 +264,7 @@ export const QualityMinimal: React.FC = () => {
                       HPLC &amp; GC-MS Assay Purity (≥ 99.0%)
                     </h5>
                     <p className="text-[11px] text-[#7E6F87] leading-relaxed mt-0.5">
-                      Verifies exact milligram potencies of 3NBP, CoQ10, PEA, CMP, and UMP without degradation peaks.
+                      Verifies exact milligram potencies of Celery Seed Extract, CoQ10, PEA, CMP, and UMP without degradation peaks.
                     </p>
                   </div>
                 </div>

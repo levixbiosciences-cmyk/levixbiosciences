@@ -135,7 +135,7 @@ export const Hero: React.FC<HeroProps> = ({
       titleAccent: 'Neurovascular Health.',
       subtitle: 'Flagship Therapy: Brainvive™ Softgel Capsules',
       description:
-        'Targeted multi-mechanistic microvascular remodeling and mitochondrial energy rescue with 3-N-Butylphthalide (3NBP) 200mg, CoQ10 100mg, L-Methylfolate, and EPA + DHA 1000mg to salvage viable brain tissue.',
+        'Targeted multi-mechanistic microvascular remodeling and mitochondrial energy rescue with Celery Seed Extract 200mg, CoQ10 100mg, L-Methylfolate, and EPA + DHA 1000mg to salvage viable brain tissue.',
       primaryBtnText: 'Explore Brainvive™',
       primaryAction: 'formulations',
       secondaryBtnText: 'Consult Chennai Desk',
@@ -145,14 +145,14 @@ export const Hero: React.FC<HeroProps> = ({
       imageCategory: 'Cerebrovascular & Penumbra Salvage',
       imageTitle: 'Active Synaptic Transmission & Cellular Repair',
       highlights: [
-        '3NBP Collateral Microcirculation',
+        'Celery Seed Extract Collateral Microcirculation',
         'Mitochondrial ATP Restoration',
         'eNOS Nitric Oxide Vasodilation',
         'Blood-Brain Barrier Resolvins',
       ],
       floatingBadge: {
         icon: <Activity className="w-4 h-4 text-[#0284C7]" />,
-        title: '3NBP 200mg + CoQ10',
+        title: 'Celery Seed Extract 200mg + CoQ10',
         subtitle: 'Synergistic Ischemic Salvage',
       },
     },
@@ -178,7 +178,7 @@ export const Hero: React.FC<HeroProps> = ({
         'Kennedy Pathway Substrates (CMP+UMP)',
         'PEA Mast Cell Downregulation',
         'Neuropathic Pain Modulation',
-        'Luteolin & Curcumin Protection',
+        'Lutein & Curcuma Longa L Protection',
       ],
       floatingBadge: {
         icon: <Award className="w-4 h-4 text-[#B47B13]" />,

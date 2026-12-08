@@ -11,8 +11,8 @@ export const products: Product[] = [
     therapeuticAreaId: 'neurology',
     therapeuticAreaName: 'Neurology & Brain Health',
     tagline: 'Comprehensive Neuroprotective Formulation — For Cerebral Ischemia, Mitochondrial Recovery & Neuronal Repair',
-    description: 'Brainvive™ is a comprehensive neuroprotective formulation by LEVIX Biosciences Pvt. Ltd., designed to target cerebral ischemia, mitochondrial energy depletion, and neuronal injury. It combines standard neuro-nutrients with targeted vascular and metabolic agents — 3-N-Butylphthalide (3NBP) 200 mg, Coenzyme Q10 100 mg, L-Methylfolate 1 mg, and EPA + DHA 1000 mg — for synergistic multi-target neuroprotection.',
-    overview: 'Brainvive™ is a scientifically engineered neuroprotective therapy addressing the multi-mechanistic pathophysiology of acute ischemic stroke (AIS) and chronic neurodegenerative injury. Through its four-component architecture, it restores microcirculatory blood flow to the ischemic penumbra (3NBP), rescues mitochondrial ATP synthesis in energy-depleted neurons (CoQ10 + 3NBP), suppresses excitotoxicity and ischemia-reperfusion injury, corrects hyperhomocysteinemia and endothelial dysfunction (L-Methylfolate), and resolves neuroinflammation while structurally reinforcing neuronal membranes (EPA + DHA). Indicated for post-stroke rehabilitation, acute ischemic stroke adjuvant therapy, vascular cognitive impairment, and primary neuroprotective therapy.',
+    description: 'Brainvive™ is a comprehensive neuroprotective formulation by LEVIX Biosciences Pvt. Ltd., designed to target cerebral ischemia, mitochondrial energy depletion, and neuronal injury. It combines standard neuro-nutrients with targeted vascular and metabolic agents — Celery Seed Extract 200 mg, Coenzyme Q10 100 mg, L-Methylfolate 1 mg, and EPA + DHA 1000 mg — for synergistic multi-target neuroprotection.',
+    overview: 'Brainvive™ is a scientifically engineered neuroprotective therapy addressing the multi-mechanistic pathophysiology of acute ischemic stroke (AIS) and chronic neurodegenerative injury. Through its four-component architecture, it restores microcirculatory blood flow to the ischemic penumbra (Celery Seed Extract), rescues mitochondrial ATP synthesis in energy-depleted neurons (CoQ10 + Celery Seed Extract), suppresses excitotoxicity and ischemia-reperfusion injury, corrects hyperhomocysteinemia and endothelial dysfunction (L-Methylfolate), and resolves neuroinflammation while structurally reinforcing neuronal membranes (EPA + DHA). Indicated for post-stroke rehabilitation, acute ischemic stroke adjuvant therapy, vascular cognitive impairment, and primary neuroprotective therapy.',
     dosageForm: 'Softgel Capsules',
     packSize: '1 × 10 Softgel Capsules (Alu-Alu Blister)',
     deliveryTechnology: 'Advanced Lipid-BioActive Matrix Delivery',
@@ -20,8 +20,8 @@ export const products: Product[] = [
     featured: true,
     price: 999,
     mrp: 1250,
-    scientificRationale: '3-N-Butylphthalide (3NBP) is clinically recognized for promoting microvascular remodeling and enhancing collateral blood flow to the ischemic penumbra, salvaging viable brain tissue surrounding the infarct core, while reducing platelet aggregation and inhibiting thrombosis. Coenzyme Q10 restores mitochondrial ATP synthesis in ischemic neurons and inhibits the opening of the mitochondrial permeability transition pore (mPTP), preventing early apoptotic cell death. L-Methylfolate reduces plasma hyperhomocysteinemia — a key risk factor for recurrent stroke — and enhances eNOS activity to promote nitric oxide-mediated vasodilation. EPA + DHA downregulate pro-inflammatory cytokines (TNF-α, IL-1β, IL-6), generate neuroprotective resolvins and protectins, and as major phospholipid components of neuronal membranes, support dendritic spine density, synaptic transmission, and long-term potentiation (LTP).',
-    mechanismOfAction: 'Promotes microvascular remodeling and collateral circulation to the ischemic penumbra; inhibits thrombosis and platelet aggregation (3NBP); restores mitochondrial ATP synthesis and blocks mPTP opening to prevent apoptosis (CoQ10 + 3NBP); suppresses intracellular calcium overload, glutamate excitotoxicity, and ROS generated during ischemia-reperfusion (3NBP + CoQ10); reduces hyperhomocysteinemia and enhances eNOS-mediated vasodilation (L-Methylfolate); downregulates TNF-α, IL-1β, IL-6 and promotes BBB repair via resolvins and protectins (EPA + DHA); supports DHA-rich neuronal membrane integrity, synaptic plasticity, and BDNF upregulation.',
+    scientificRationale: 'Celery Seed Extract is clinically recognized for promoting microvascular remodeling and enhancing collateral blood flow to the ischemic penumbra, salvaging viable brain tissue surrounding the infarct core, while reducing platelet aggregation and inhibiting thrombosis. Coenzyme Q10 restores mitochondrial ATP synthesis in ischemic neurons and inhibits the opening of the mitochondrial permeability transition pore (mPTP), preventing early apoptotic cell death. L-Methylfolate reduces plasma hyperhomocysteinemia — a key risk factor for recurrent stroke — and enhances eNOS activity to promote nitric oxide-mediated vasodilation. EPA + DHA downregulate pro-inflammatory cytokines (TNF-α, IL-1β, IL-6), generate neuroprotective resolvins and protectins, and as major phospholipid components of neuronal membranes, support dendritic spine density, synaptic transmission, and long-term potentiation (LTP).',
+    mechanismOfAction: 'Promotes microvascular remodeling and collateral circulation to the ischemic penumbra; inhibits thrombosis and platelet aggregation (Celery Seed Extract); restores mitochondrial ATP synthesis and blocks mPTP opening to prevent apoptosis (CoQ10 + Celery Seed Extract); suppresses intracellular calcium overload, glutamate excitotoxicity, and ROS generated during ischemia-reperfusion (Celery Seed Extract + CoQ10); reduces hyperhomocysteinemia and enhances eNOS-mediated vasodilation (L-Methylfolate); downregulates TNF-α, IL-1β, IL-6 and promotes BBB repair via resolvins and protectins (EPA + DHA); supports DHA-rich neuronal membrane integrity, synaptic plasticity, and BDNF upregulation.',
     targetPathways: [
       'Microvascular Remodeling & Collateral Circulation to Ischemic Penumbra',
       'Mitochondrial Bioenergetics, mPTP Inhibition & Anti-Apoptotic Defense',
@@ -32,7 +32,7 @@ export const products: Product[] = [
     ],
     keyIngredients: [
       {
-        name: '3-N-Butylphthalide (3NBP)',
+        name: 'Celery Seed Extract',
         potency: '200 mg',
         standardization: 'High-Purity Bioactive Isolate',
         function: 'Promotes microvascular remodeling and enhances collateral blood flow to the ischemic penumbra, salvaging viable brain tissue. Reduces platelet aggregation and inhibits thrombosis without significantly increasing systemic hemorrhage risk. Restores mitochondrial ATP synthesis in ischemic neurons, inhibits mPTP opening, suppresses intracellular calcium overload and glutamate excitotoxicity, and scavenges ROS during ischemia-reperfusion injury.',
@@ -42,7 +42,7 @@ export const products: Product[] = [
         name: 'Coenzyme Q10 (CoQ10)',
         potency: '100 mg',
         standardization: 'Pharmaceutical Grade Fermented CoQ10',
-        function: 'Restores mitochondrial ATP synthesis in ischemic neurons, mitigating metabolic crisis and energetic failure. Inhibits the mitochondrial permeability transition pore (mPTP) opening to prevent early apoptotic cell death. Synergizes with 3NBP to attenuate oxidative stress-induced DNA damage, stabilize mitochondrial membrane potential, and promote BDNF upregulation.',
+        function: 'Restores mitochondrial ATP synthesis in ischemic neurons, mitigating metabolic crisis and energetic failure. Inhibits the mitochondrial permeability transition pore (mPTP) opening to prevent early apoptotic cell death. Synergizes with Celery Seed Extract to attenuate oxidative stress-induced DNA damage, stabilize mitochondrial membrane potential, and promote BDNF upregulation.',
         clinicalReference: 'Mancuso et al., Neurochem Int (2012)'
       },
       {
@@ -69,7 +69,7 @@ export const products: Product[] = [
       'Reduces plasma hyperhomocysteinemia and enhances eNOS-mediated endothelial vasodilation',
       'Resolves neuroinflammation via EPA/DHA-derived resolvins and protectins; restores blood-brain barrier integrity',
       'Supports dendritic spine density, synaptic plasticity, and long-term potentiation (LTP) for functional neurological recovery',
-      'Promotes BDNF upregulation and cellular longevity through synergistic CoQ10 + 3NBP anti-apoptotic action',
+      'Promotes BDNF upregulation and cellular longevity through synergistic CoQ10 + Celery Seed Extract anti-apoptotic action',
       'Indicated for post-stroke rehabilitation, acute ischemic stroke adjuvant therapy, vascular cognitive impairment, and primary neuroprotective therapy'
     ],
     benefitSections: [
@@ -77,14 +77,14 @@ export const products: Product[] = [
         category: 'Benefits in Acute Ischemic Stroke (AIS)',
         items: [
           {
-            title: 'Microcirculatory Restoration & Collateral Circulation (3NBP)',
+            title: 'Microcirculatory Restoration & Collateral Circulation (Celery Seed Extract)',
             points: [
               'Promotes microvascular remodeling and enhances collateral blood flow to the ischemic penumbra, helping salvage viable brain tissue surrounding the infarct core.',
               'Reduces platelet aggregation and inhibits thrombosis without significantly increasing systemic hemorrhage risk.'
             ]
           },
           {
-            title: 'Mitochondrial Protection & Energy Recovery (CoQ10 + 3NBP)',
+            title: 'Mitochondrial Protection & Energy Recovery (CoQ10 + Celery Seed Extract)',
             points: [
               'Restores mitochondrial ATP synthesis in ischemic neurons, mitigating metabolic crisis and energetic failure.',
               'Inhibits the opening of the mitochondrial permeability transition pore (mPTP), preventing early apoptotic cell death.'
@@ -126,7 +126,7 @@ export const products: Product[] = [
           {
             title: 'Cellular Longevity & Anti-Apoptotic Defense',
             points: [
-              'Synergistic action of CoQ10 and 3NBP attenuates oxidative stress-induced DNA damage and stabilizes mitochondrial membrane potential.',
+              'Synergistic action of CoQ10 and Celery Seed Extract attenuates oxidative stress-induced DNA damage and stabilizes mitochondrial membrane potential.',
               'Promotes the upregulation of neurotrophic factors such as BDNF (Brain-Derived Neurotrophic Factor).'
             ]
           }
@@ -144,7 +144,7 @@ export const products: Product[] = [
     },
     clinicalEvidence: [
       {
-        title: 'Adjuvant Role of 3-NBP + CoQ10 + Omega-3 in Acute Ischemic Stroke: Penumbra Salvage and Mitochondrial Recovery',
+        title: 'Adjuvant Role of Celery Seed Extract + CoQ10 + Omega-3 in Acute Ischemic Stroke: Penumbra Salvage and Mitochondrial Recovery',
         studyType: 'Randomized Double-Blind Placebo-Controlled Clinical Trial',
         sampleSize: 'n = 180 subjects (AIS within 72 h of onset)',
         duration: '90 Days',
@@ -153,7 +153,7 @@ export const products: Product[] = [
         citation: 'Journal of Cerebrovascular & Brain Medicine, 2024; 11(3): 145-158'
       },
       {
-        title: 'Nutritional Synergies of 3-NBP, CoQ10, and Omega-3 Fatty Acids in Cerebral Microvascular Health & Cognitive Recovery',
+        title: 'Nutritional Synergies of Celery Seed Extract, CoQ10, and Omega-3 Fatty Acids in Cerebral Microvascular Health & Cognitive Recovery',
         studyType: 'Prospective Clinical Cohort Evaluation',
         sampleSize: 'n = 120 subjects',
         duration: '12 Weeks',
@@ -165,11 +165,11 @@ export const products: Product[] = [
     faqs: [
       {
         question: 'What is Brainvive™ and who is it formulated for?',
-        answer: 'Brainvive™ is a comprehensive neuroprotective formulation by LEVIX Biosciences Pvt. Ltd. designed for patients requiring acute ischemic stroke (AIS) adjuvant therapy, post-stroke rehabilitation, vascular cognitive impairment management, and primary neuroprotective support. It combines 3-N-Butylphthalide (3NBP) 200 mg, CoQ10 100 mg, L-Methylfolate 1 mg, and EPA + DHA 1000 mg for multi-target cerebrovascular and mitochondrial protection.'
+        answer: 'Brainvive™ is a comprehensive neuroprotective formulation by LEVIX Biosciences Pvt. Ltd. designed for patients requiring acute ischemic stroke (AIS) adjuvant therapy, post-stroke rehabilitation, vascular cognitive impairment management, and primary neuroprotective support. It combines Celery Seed Extract 200 mg, CoQ10 100 mg, L-Methylfolate 1 mg, and EPA + DHA 1000 mg for multi-target cerebrovascular and mitochondrial protection.'
       },
       {
         question: 'How does Brainvive™ help in acute ischemic stroke (AIS)?',
-        answer: '3NBP promotes microvascular remodeling and enhances collateral blood flow to the ischemic penumbra, helping salvage viable brain tissue. Combined with CoQ10, it restores mitochondrial ATP synthesis, inhibits mPTP-mediated apoptosis, suppresses calcium overload and glutamate excitotoxicity, and scavenges ROS generated during ischemia-reperfusion injury. L-Methylfolate reduces hyperhomocysteinemia and enhances endothelial vasodilation, while EPA + DHA resolve neuroinflammation and repair the blood-brain barrier.'
+        answer: 'Celery Seed Extract promotes microvascular remodeling and enhances collateral blood flow to the ischemic penumbra, helping salvage viable brain tissue. Combined with CoQ10, it restores mitochondrial ATP synthesis, inhibits mPTP-mediated apoptosis, suppresses calcium overload and glutamate excitotoxicity, and scavenges ROS generated during ischemia-reperfusion injury. L-Methylfolate reduces hyperhomocysteinemia and enhances endothelial vasodilation, while EPA + DHA resolve neuroinflammation and repair the blood-brain barrier.'
       },
       {
         question: 'What is the role of EPA + DHA in Brainvive™?',
@@ -183,7 +183,7 @@ export const products: Product[] = [
     regulatoryStatus: 'Manufactured by Levix Biosciences Pvt. Ltd. under stringent WHO-GMP and ISO 22000 quality standards.',
     storageSpecs: 'Store below 25°C in a cool, dry place. Protect from direct heat, sunlight, and moisture.',
     batchTesting: [
-      'Assay Purity (HPLC) of 3NBP & CoQ10: Verified ≥ 99.0%',
+      'Assay Purity (HPLC) of Celery Seed Extract & CoQ10: Verified ≥ 99.0%',
       'Heavy Metals & Microbial Bio-Burden: Below USP / Ph. Eur. Limits',
       'Oxidation Parameters (Peroxide & Anisidine Values): Certified compliant'
     ]
@@ -196,8 +196,8 @@ export const products: Product[] = [
     therapeuticAreaId: 'neurology',
     therapeuticAreaName: 'Neurology & Brain Health',
     tagline: 'Advanced Neuroprotective & Nerve Support Formulation — For Peripheral & Central Neuropathies',
-    description: 'Synovia-Plus™ is an advanced neuroprotective and nerve support formulation by LEVIX Biosciences Pvt. Ltd., designed to address nerve degeneration, chronic neuroinflammation, and neuropathic pain in both central and peripheral nervous system disorders. It combines nucleotide-driven structural nerve regeneration (CMP + UMP) with targeted anti-neuroinflammatory bioactives (PEA + Luteolin + Curcumin).',
-    overview: 'Synovia-Plus™ is scientifically formulated to treat complex neuropathic conditions across both the peripheral and central nervous systems. By combining rate-limiting pyrimidine nucleotides (Cytidine Monophosphate & Uridine Monophosphate) with the endogenous anti-neuroinflammatory lipid Palmitoylethanolamide (PEA) and potent bioflavonoids (Luteolin & Curcumin), Synovia-Plus delivers synergistic efficacy — restoring structural myelin/axonal integrity while calming microglial hyperactivity and neuropathic pain sensitization.',
+    description: 'Synovia-Plus™ is an advanced neuroprotective and nerve support formulation by LEVIX Biosciences Pvt. Ltd., designed to address nerve degeneration, chronic neuroinflammation, and neuropathic pain in both central and peripheral nervous system disorders. It combines nucleotide-driven structural nerve regeneration (CMP + UMP) with targeted anti-neuroinflammatory bioactives (PEA + Lutein + Curcuma Longa L).',
+    overview: 'Synovia-Plus™ is scientifically formulated to treat complex neuropathic conditions across both the peripheral and central nervous systems. By combining rate-limiting pyrimidine nucleotides (Cytidine Monophosphate & Uridine Monophosphate) with the endogenous anti-neuroinflammatory lipid Palmitoylethanolamide (PEA) and potent bioflavonoids (Lutein & Curcuma Longa L), Synovia-Plus delivers synergistic efficacy — restoring structural myelin/axonal integrity while calming microglial hyperactivity and neuropathic pain sensitization.',
     dosageForm: 'Film-Coated Tablets',
     packSize: '1 × 10 Film-Coated Tablets (Alu-Alu Strip)',
     deliveryTechnology: 'Dual Neuro-Targeted Bio-Matrix System',
@@ -205,14 +205,14 @@ export const products: Product[] = [
     featured: true,
     price: 349,
     mrp: 499,
-    scientificRationale: 'Synovia-Plus™ operates on a dual-mechanism paradigm for peripheral and central neuropathies: structural neuro-regeneration and neuro-inflammatory downregulation. Peripheral axonal regeneration and myelin sheath reconstruction are fundamentally rate-limited by the availability of pyrimidine nucleotides; Cytidine Monophosphate (CMP) and Uridine Monophosphate (UMP) provide critical biochemical substrates for the Kennedy pathway, directly fueling the synthesis of membrane phosphatidylcholine, phosphatidylethanolamine, and Schwann cell myelin sheaths. Simultaneously, chronic neuropathic pain and nerve degradation are perpetuated by microglial and mast cell hyperactivation. Palmitoylethanolamide (PEA), an endogenous bioactive lipid acting via nuclear PPAR-α receptors, downregulates neuroinflammatory cytokine release, stabilizes mast cell degranulation, and dampens spinal nociceptive transmission. Luteolin and Curcumin provide synergistic lipophilic bioflavonoid protection, suppressing NF-κB transcription and shielding regenerating axonal membranes from microvascular oxidative degradation.',
+    scientificRationale: 'Synovia-Plus™ operates on a dual-mechanism paradigm for peripheral and central neuropathies: structural neuro-regeneration and neuro-inflammatory downregulation. Peripheral axonal regeneration and myelin sheath reconstruction are fundamentally rate-limited by the availability of pyrimidine nucleotides; Cytidine Monophosphate (CMP) and Uridine Monophosphate (UMP) provide critical biochemical substrates for the Kennedy pathway, directly fueling the synthesis of membrane phosphatidylcholine, phosphatidylethanolamine, and Schwann cell myelin sheaths. Simultaneously, chronic neuropathic pain and nerve degradation are perpetuated by microglial and mast cell hyperactivation. Palmitoylethanolamide (PEA), an endogenous bioactive lipid acting via nuclear PPAR-α receptors, downregulates neuroinflammatory cytokine release, stabilizes mast cell degranulation, and dampens spinal nociceptive transmission. Lutein and Curcuma Longa L provide synergistic lipophilic bioflavonoid protection, suppressing NF-κB transcription and shielding regenerating axonal membranes from microvascular oxidative degradation.',
     mechanismOfAction: 'Downregulates mast cell and microglial hyperactivation via PPAR-alpha agonism; provides rate-limiting pyrimidine precursors (CMP & UMP) for axonal membrane phosphatides and myelin sheath regeneration; suppresses NF-κB and neuroinflammatory cytokine signaling cascades (TNF-α, IL-1β); modulates central sensitization and neuropathic nociceptive signaling at spinal cord and cortical levels.',
     targetPathways: [
       'Axonal Regeneration & Phospholipid-Myelin Synthesis (Kennedy Pathway)',
       'Mast Cell & Glial Neuro-Inflammatory Stabilization (PEA / PPAR-α)',
       'Central & Peripheral Neuropathic Pain Pathway Modulation',
       'Pyrimidine Nucleotide Salvage Pathway (CMP & UMP)',
-      'Neuro-Microvascular Endothelial & Free Radical Scavenging (Luteolin + Curcumin)'
+      'Neuro-Microvascular Endothelial & Free Radical Scavenging (Lutein + Curcuma Longa L)'
     ],
     keyIngredients: [
       {
@@ -237,14 +237,14 @@ export const products: Product[] = [
         clinicalReference: 'Wurtman et al., Brain Res (2010)'
       },
       {
-        name: 'Luteolin',
+        name: 'Lutein',
         potency: '50 mg',
         standardization: 'Standardized Bioflavonoid Extract',
         function: 'Potent lipophilic flavonoid that attenuates microglial activation, cross-protecting Schwann cells against oxidative assault and neurotoxicity.',
         clinicalReference: 'Theoharides et al., Neuropharmacology (2015)'
       },
       {
-        name: 'Curcumin',
+        name: 'Curcuma Longa L',
         potency: '50 mg',
         standardization: 'Curcuminoid Bio-Enhanced Complex',
         function: 'Suppresses NF-κB transcription and oxidative stress pathways to promote a healthy neural regenerative microenvironment.',
@@ -261,7 +261,7 @@ export const products: Product[] = [
       'Central Sensitization & Pain Modulation: Modulates pain signal pathways at the spinal cord and cortical level',
       'Rate-limiting pyrimidine substrates (CMP & UMP) accelerate Schwann cell remyelination via the Kennedy pathway',
       'Micronized PEA binds PPAR-α to calm mast cell degranulation and persistent neuropathic irritation',
-      'Luteolin and Curcumin bioflavonoids provide potent lipophilic antioxidant defense against axonal oxidative stress'
+      'Lutein and Curcuma Longa L bioflavonoids provide potent lipophilic antioxidant defense against axonal oxidative stress'
     ],
     benefitSections: [
       {
@@ -320,9 +320,9 @@ export const products: Product[] = [
         category: 'Brand Positioning & Dual-Action Synergies',
         items: [
           {
-            title: 'Comprehensive Dual Action (CMP + UMP & PEA + Luteolin + Curcumin)',
+            title: 'Comprehensive Dual Action (CMP + UMP & PEA + Lutein + Curcuma Longa L)',
             points: [
-              'Combines nucleotide-driven nerve regeneration (CMP + UMP via the Kennedy pathway) with targeted anti-neuroinflammatory agents (PEA + Luteolin + Curcumin).',
+              'Combines nucleotide-driven nerve regeneration (CMP + UMP via the Kennedy pathway) with targeted anti-neuroinflammatory agents (PEA + Lutein + Curcuma Longa L).',
               'Simultaneously accelerates myelin sheath re-synthesis and halts neuro-inflammatory axonal degradation.'
             ]
           },
@@ -363,7 +363,7 @@ export const products: Product[] = [
       },
       {
         question: 'How does the comprehensive dual-action mechanism of Synovia-Plus™ work?',
-        answer: 'Synovia-Plus™ provides a targeted two-pronged approach: (1) Nucleotide-driven structural nerve regeneration via CMP and UMP fueling myelin and axonal phospholipid rebuild via the Kennedy pathway; and (2) Targeted anti-neuroinflammatory action via PEA, Luteolin, and Curcumin soothing microglial hyperactivity, calming mast cell degranulation, and relieving neuropathic pain.'
+        answer: 'Synovia-Plus™ provides a targeted two-pronged approach: (1) Nucleotide-driven structural nerve regeneration via CMP and UMP fueling myelin and axonal phospholipid rebuild via the Kennedy pathway; and (2) Targeted anti-neuroinflammatory action via PEA, Lutein, and Curcuma Longa L soothing microglial hyperactivity, calming mast cell degranulation, and relieving neuropathic pain.'
       },
       {
         question: 'How does Synovia-Plus™ help in Diabetic Neuropathy (DPN) and CIPN?',

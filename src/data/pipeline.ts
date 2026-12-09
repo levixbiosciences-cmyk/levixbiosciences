@@ -129,7 +129,7 @@ export const rAndDTimeline = [
   {
     step: '03',
     title: 'Analytical & Safety Validation',
-    description: 'Subjecting formulations to HPLC assay purity, heavy metals ICP-MS, residual solvent chromatography, and cellular cytotoxicity screens exceeding USP standards.',
+    description: 'Subjecting products to HPLC assay purity, heavy metals ICP-MS, residual solvent chromatography, and cellular cytotoxicity screens exceeding USP standards.',
     duration: 'Months 14 - 20',
     deliverables: ['ICH stability dossier', 'Toxicology clearance summary', 'Certificate of Analysis (CoA) validation']
   },

@@ -234,7 +234,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
                 "
               />
 
-              Specialized Formulations
+              Specialized Products
 
             </div>
 
@@ -252,7 +252,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
                 leading-[1.08]
               "
             >
-              Featured Formulations
+              Featured Products
 
               <span
                 className="
@@ -294,7 +294,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
                 max-w-2xl
               "
             >
-              Explore our specialized healthcare formulations.
+              Explore our specialized healthcare products.
               Order directly through WhatsApp or add products to
               your cart for bulk dispatch from our Chennai facility.
             </p>
@@ -339,7 +339,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
 
               <input
                 type="text"
-                placeholder="Search formulations..."
+                placeholder="Search products..."
                 value={searchQuery}
                 onChange={(e) =>
                   setSearchQuery(e.target.value)
@@ -489,7 +489,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
             <span className="font-bold text-[#7137A5]">
               {filteredProducts.length}
             </span>{' '}
-            formulations
+            products
           </p>
 
           <div
@@ -1151,7 +1151,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
                 text-[#302637]
               "
             >
-              No formulations found
+              No products found
             </h3>
 
             <p
@@ -1180,7 +1180,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
                 hover:text-[#5D278C]
               "
             >
-              View all formulations
+              View all products
 
               <ArrowRight className="w-4 h-4" />
             </button>
@@ -1230,7 +1230,7 @@ export const FormulationsMinimal: React.FC<FormulationsMinimalProps> = ({
               font-semibold
               text-[#5F5365]
             ">
-              Quality-focused pharmaceutical formulations
+              Quality-focused pharmaceutical products
             </span>
 
           </div>

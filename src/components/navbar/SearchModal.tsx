@@ -257,7 +257,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose, onNav
 
         {/* Footer */}
         <div className="px-6 py-3 bg-[#071521] border-t border-white/10 text-xs text-[#66737F] flex items-center justify-between">
-          <span>Search index includes all clinical formulations & research dossiers</span>
+          <span>Search index includes all clinical products & research dossiers</span>
           <span className="text-[11px] font-mono text-[#B9D8D6]">Demo Scientific Database</span>
         </div>
       </div>

@@ -41,7 +41,7 @@ export const researchPrinciples: ResearchPrinciple[] = [
     id: 'principle-safety',
     number: '04',
     title: 'Safety-Focused Development',
-    description: 'Formulations undergo rigorous toxicology screens, gut mucosal barrier compatibility testing, stability studies, and heavy metal testing surpassing pharmacopeial standards.',
+    description: 'Products undergo rigorous toxicology screens, gut mucosal barrier compatibility testing, stability studies, and heavy metal testing surpassing pharmacopeial standards.',
     iconName: 'ShieldCheck',
     keyAspects: [
       'Zero synthetic excipient toxicity or harsh chemical colorants',
@@ -141,7 +141,7 @@ export const sciencePlatforms: SciencePlatform[] = [
     shortDesc: 'Proprietary phospholipid encapsulation preventing gastric degradation and boosting cellular absorption.',
     deepDescription: 'Protects sensitive biomolecules from harsh gastric acid while facilitating lymphatic and enterocyte uptake through specialized lipid micelle transcytosis.',
     biologicalTarget: 'Enterocyte Brush Border, Transcellular Lymphatic Transport',
-    formulationLead: 'Applied across 8 Portfolio Formulations',
+    formulationLead: 'Applied across 8 Portfolio Products',
     clinicalPhase: 'Patented Technology Platform',
     publicationsCount: 27
   },

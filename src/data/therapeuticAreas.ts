@@ -29,7 +29,7 @@ export const therapeuticAreas: TherapeuticArea[] = [
     subtitle: 'Endothelial Protection & Arterial Elasticity Modulation',
     iconName: 'Activity',
     description: 'Advancing evidence-led cardiovascular therapeutics engineered to optimize vascular endothelial nitric oxide bioavailability, reduce arterial stiffness, and stabilize lipid peroxides.',
-    clinicalRationale: 'Endothelial dysfunction represents the initiating step in ischemic cascade. Our formulations target microvascular shear resistance, homocysteine metabolism, and mitochondrial energy delivery in cardiomyocytes.',
+    clinicalRationale: 'Endothelial dysfunction represents the initiating step in ischemic cascade. Our products target microvascular shear resistance, homocysteine metabolism, and mitochondrial energy delivery in cardiomyocytes.',
     pathophysiologyFocus: [
       'Endothelial Nitric Oxide Synthase (eNOS) uncoupling',
       'Vascular smooth muscle cell calcification pathways',
@@ -71,7 +71,7 @@ export const therapeuticAreas: TherapeuticArea[] = [
     subtitle: 'Glomerular Filtration Support & Glycemic Homeostasis',
     iconName: 'ShieldAlert',
     description: 'Therapeutic solutions targeted at mitigating renal tubular oxidative stress, systemic advanced glycation end-products (AGEs), and maintaining tubulointerstitial integrity in chronic metabolic stress.',
-    clinicalRationale: 'The kidney experiences profound hemodynamic and glycemic shear stress. Our formulations modulate podocyte slit diaphragm proteins and decrease systemic uremic toxin buildup.',
+    clinicalRationale: 'The kidney experiences profound hemodynamic and glycemic shear stress. Our products modulate podocyte slit diaphragm proteins and decrease systemic uremic toxin buildup.',
     pathophysiologyFocus: [
       'Glomerular hyperfiltration & podocyte effacement',
       'Advanced Glycation End-Product (AGE) accumulation',
@@ -91,7 +91,7 @@ export const therapeuticAreas: TherapeuticArea[] = [
     title: 'Pediatrics & Neurodevelopment',
     subtitle: 'Bioavailable Nutritionals for Early Neurological & Immune Maturation',
     iconName: 'Sparkles',
-    description: 'Carefully engineered, taste-optimized, high-compliance formulations for pediatric neurodevelopment, gut mucosal barrier strengthening, and cellular immune priming.',
+    description: 'Carefully engineered, taste-optimized, high-compliance products for pediatric neurodevelopment, gut mucosal barrier strengthening, and cellular immune priming.',
     clinicalRationale: 'Pediatric biological systems require pure, allergen-tested, microencapsulated micronutrients capable of crossing metabolic barriers without gastrointestinal distress or compliance barriers.',
     pathophysiologyFocus: [
       'Early synaptic myelination & phospholipid membrane incorporation',

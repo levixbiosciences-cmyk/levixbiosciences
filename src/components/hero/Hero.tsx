@@ -69,10 +69,10 @@ export const Hero: React.FC<HeroProps> = ({
       titleAccent: 'Health You Feel.',
       subtitle: 'LEVIX Biosciences Pvt Ltd • Subsidiary of Levix Pharma (Est. 2022)',
       description:
-        "LEVIX Biosciences Pvt Ltd An ISO-9001-2015 Certified Company, And It's a Subsidiary of parent company Levix Pharma (established in 2022), is a dedicated healthcare and specialized formulations company based in Kolathur, Chennai. We blend pharmaceutical rigor with modern bioactive delivery platforms to provide healthcare professionals and patients with formulations that deliver measurable clinical results.",
+        "LEVIX Biosciences Pvt Ltd An ISO-9001-2015 Certified Company, And It's a Subsidiary of parent company Levix Pharma (established in 2022), is a dedicated healthcare and specialized products company based in Kolathur, Chennai. We blend pharmaceutical rigor with modern bioactive delivery platforms to provide healthcare professionals and patients with products that deliver measurable clinical results.",
       quote:
         "Levix Biosciences Pvt.Ltd one of the best and a reliable pharma company in India and a healthcare partner. We are not only committed to developing innovative technologies, but also we Committed to provide the best services to medical fraternities across the Country ..Thereby improving the quality of a patient's life; helping them live a normal, happy & active life.",
-      primaryBtnText: 'Explore Formulations',
+      primaryBtnText: 'Explore Products',
       primaryAction: 'formulations',
       secondaryBtnText: 'View Certificate PDF',
       secondaryAction: 'certificate',
@@ -105,7 +105,7 @@ export const Hero: React.FC<HeroProps> = ({
         "Levix Biosciences Pvt.Ltd one of the best and a reliable pharma company in India and a healthcare partner. We are not only committed to developing innovative technologies, but also we Committed to provide the best services to medical fraternities across the Country ..Thereby improving the quality of a patient's life; helping them live a normal, happy & active life.",
       quote:
         '“Science You Trust, Health You Feel.” — Blending pharmaceutical rigor with modern bioactive delivery platforms to deliver clinical excellence nationwide.',
-      primaryBtnText: 'Our Formulations',
+      primaryBtnText: 'Our Products',
       primaryAction: 'formulations',
       secondaryBtnText: 'Partner With Us',
       secondaryAction: 'contact',
@@ -192,7 +192,7 @@ export const Hero: React.FC<HeroProps> = ({
       badgeText: 'State-of-the-Art Cleanroom Infrastructure',
       badgeTheme: 'purple',
       titleLead: 'Innovative',
-      titleAccent: 'Pharmaceutical Formulations.',
+      titleAccent: 'Pharmaceutical Products.',
       subtitle: 'Analytical Rigor • Kolathur, Chennai Headquarters',
       description:
         'Class 10,000 cleanrooms, automated continuous blister lines, and 100% compendial HPLC batch purity testing ensure clinical efficacy and safety from manufacturing to patient administration.',

@@ -48,7 +48,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
       `Direct Inquiry: ${formData.name || 'New Client'} (${formData.phone || 'No phone'}) - LEVIX Biosciences`
     );
     const body = encodeURIComponent(
-      `Dear LEVIX Biosciences Team,\n\nI am contacting you via the website direct message desk regarding product formulations and pricing quotes.\n\n• Full Name: ${formData.name}\n• Phone Number: ${formData.phone}\n• Email Address: ${formData.email || 'Not specified'}\n\n• Formulation Requirement / Inquiry Details:\n${formData.message || 'General inquiry regarding formulations and institutional quotes.'}\n\n---\nTransmitted to: ${targetEmail}\nLEVIX Biosciences Pvt. Ltd. (Chennai Desk)`
+      `Dear LEVIX Biosciences Team,\n\nI am contacting you via the website direct message desk regarding products and pricing quotes.\n\n• Full Name: ${formData.name}\n• Phone Number: ${formData.phone}\n• Email Address: ${formData.email || 'Not specified'}\n\n• Formulation Requirement / Inquiry Details:\n${formData.message || 'General inquiry regarding products and institutional quotes.'}\n\n---\nTransmitted to: ${targetEmail}\nLEVIX Biosciences Pvt. Ltd. (Chennai Desk)`
     );
 
     const mailto = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
@@ -257,7 +257,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
                     </div>
 
                     <a
-                      href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20formulations."
+                      href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20products."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-lg font-bold font-mono text-[#32164F] hover:text-[#25D366] transition-colors block mt-1"
@@ -272,7 +272,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
 
                   <div className="space-y-2">
                     <a
-                      href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20formulations."
+                      href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20products."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 shadow-sm hover:shadow-md transition-all touch-target"
@@ -307,7 +307,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
 
                     <div className="mt-3 p-3 rounded-xl bg-white border border-[#EEDBFA]/80 shadow-xs">
                       <p className="text-xs sm:text-[13px] text-[#4F3E5A] italic leading-relaxed font-medium">
-                        &ldquo;Direct email desk for formulations, institutional orders &amp; quotes.&rdquo;
+                        &ldquo;Direct email desk for products, institutional orders &amp; quotes.&rdquo;
                       </p>
                     </div>
 
@@ -318,7 +318,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
 
                   <div className="space-y-2">
                     <a
-                      href="https://mail.google.com/mail/?view=cm&fs=1&to=levixbiosciences@gmail.com&su=Formulation%20Inquiry%20%26%20Quotes%20-%20LEVIX%20Biosciences&body=Dear%20LEVIX%20Biosciences%20Team,%0A%0AI%20am%20reaching%20out%20to%20inquire%20about%20your%20formulations,%20product%20details,%20and%20institutional%20pricing%20quotes.%0A%0A•%20Name:%20%0A•%20Phone:%20%0A•%20Requirement:%20%0A%0AThank%20you."
+                      href="https://mail.google.com/mail/?view=cm&fs=1&to=levixbiosciences@gmail.com&su=Formulation%20Inquiry%20%26%20Quotes%20-%20LEVIX%20Biosciences&body=Dear%20LEVIX%20Biosciences%20Team,%0A%0AI%20am%20reaching%20out%20to%20inquire%20about%20your%20products,%20product%20details,%20and%20institutional%20pricing%20quotes.%0A%0A•%20Name:%20%0A•%20Phone:%20%0A•%20Requirement:%20%0A%0AThank%20you."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full py-2.5 px-3 rounded-xl bg-[#32164F] hover:bg-[#7137A5] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 shadow-sm transition-all touch-target"
@@ -328,7 +328,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
                     </a>
 
                     <a
-                      href="mailto:levixbiosciences@gmail.com?subject=Formulation%20Inquiry%20%26%20Quotes%20-%20LEVIX%20Biosciences&body=Dear%20LEVIX%20Biosciences%20Team,%0A%0AI%20am%20reaching%20out%20to%20inquire%20about%20your%20formulations,%20product%20details,%20and%20institutional%20pricing%20quotes.%0A%0A•%20Name:%20%0A•%20Phone:%20%0A•%20Requirement:%20%0A%0AThank%20you."
+                      href="mailto:levixbiosciences@gmail.com?subject=Formulation%20Inquiry%20%26%20Quotes%20-%20LEVIX%20Biosciences&body=Dear%20LEVIX%20Biosciences%20Team,%0A%0AI%20am%20reaching%20out%20to%20inquire%20about%20your%20products,%20product%20details,%20and%20institutional%20pricing%20quotes.%0A%0A•%20Name:%20%0A•%20Phone:%20%0A•%20Requirement:%20%0A%0AThank%20you."
                       className="w-full py-2 px-3 rounded-xl bg-white hover:bg-[#F5EFF9] text-[#7137A5] border border-[#EEE6F2] text-[11px] font-bold text-center flex items-center justify-center gap-1.5 transition-all"
                     >
                       <ExternalLink className="w-3 h-3" />
@@ -561,7 +561,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
                       <span>WhatsApp inquiries &amp; quotes:</span>
 
                       <a
-                        href="https://api.whatsapp.com/send/?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20formulations."
+                        href="https://api.whatsapp.com/send/?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20products."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="font-bold text-[#25D366] hover:underline flex items-center gap-1 font-mono"
@@ -611,7 +611,7 @@ export const ContactMinimal: React.FC<ContactMinimalProps> = ({
 
             <div className="flex flex-wrap items-center gap-2.5">
               <a
-                href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20formulations."
+                href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20products."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold transition-all shadow-sm"

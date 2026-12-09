@@ -294,7 +294,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
               {/* WhatsApp Inquiry & Quotes Button */}
               <div className="pt-2">
                 <a
-                  href="https://api.whatsapp.com/send/?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20formulations."
+                  href="https://api.whatsapp.com/send/?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20products."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-2.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold text-center flex items-center justify-center gap-2 shadow-sm transition-all"

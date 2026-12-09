@@ -422,13 +422,13 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 </div>
                 <h3 className="text-base font-bold text-[#0B1324]">Your cart is empty</h3>
                 <p className="text-xs text-[#64748B] max-w-xs mx-auto">
-                  Browse our formulations and click &quot;Add to Cart&quot; to order directly via WhatsApp.
+                  Browse our products and click &quot;Add to Cart&quot; to order directly via WhatsApp.
                 </p>
                 <button
                   onClick={onClose}
                   className="mt-2 px-5 py-2.5 rounded-xl bg-[#7137A5] text-white text-xs font-bold shadow hover:bg-[#5E2B8C] transition-colors"
                 >
-                  Explore Formulations
+                  Explore Products
                 </button>
               </div>
             ) : (
@@ -536,7 +536,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   <div className="p-2.5 rounded-xl bg-white border border-[#E5D5F0] flex items-start gap-2 shadow-xs mb-3">
                     <AlertCircle className="w-4 h-4 text-[#7137A5] shrink-0 mt-0.5" />
                     <p className="text-[11px] text-[#4A1D75] leading-snug font-medium italic">
-                      &quot;Doctor description / prescription is mandatory to dispense specialized neuro &amp; therapeutic formulations.&quot;
+                      &quot;Doctor description / prescription is mandatory to dispense specialized neuro &amp; therapeutic products.&quot;
                     </p>
                   </div>
 

@@ -12,7 +12,7 @@ export const companyStats = [
     value: '25+',
     number: 25,
     suffix: '+',
-    label: 'Therapeutic Formulations',
+    label: 'Therapeutic Products',
     description: 'Evidence-informed pharmaceutical brands across 5 medical disciplines.'
   },
   {
@@ -97,7 +97,7 @@ export const companyInfo = {
   name: 'LEVIX Biosciences Pvt. Ltd.',
   tagline: 'Science You Trust, Health You Feel.',
   founded: '2022',
-  legalStatus: 'Specialized Healthcare & Formulations Corporate',
+  legalStatus: 'Specialized Healthcare & Products Corporate',
   gst: '33AAHCL0903B1Z9',
   gstin: '33AAHCL0903B1Z9',
   iso: 'ISO 9001:2015 (UBML-QMS-2809026005)',

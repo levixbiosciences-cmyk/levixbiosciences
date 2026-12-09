@@ -329,7 +329,7 @@ export const QualityMinimal: React.FC = () => {
               </h4>
               <p className="text-xs sm:text-sm text-[#625A68] mt-1 max-w-xl">
                 Certified by Universal Benchmarking Limited (UK) • Certificate No:{' '}
-                <strong className="text-[#7137A5]">UBML-QMS-2809026005</strong>. Scope includes marketing, trading, relabelling, distribution, and supply of pharmaceutical and healthcare formulations.
+                <strong className="text-[#7137A5]">UBML-QMS-2809026005</strong>. Scope includes marketing, trading, relabelling, distribution, and supply of pharmaceutical and healthcare products.
               </p>
             </div>
           </div>

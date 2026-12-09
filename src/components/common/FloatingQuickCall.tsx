@@ -28,7 +28,7 @@ export const FloatingQuickCall: React.FC = () => {
         </a>
 
         <a
-          href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20formulations."
+          href="https://api.whatsapp.com/send?phone=918870889620&text=Hello%20LEVIX%20Biosciences,%20I%20would%20like%20to%20make%20an%20inquiry%20and%20request%20pricing%20quotes%20for%20your%20products."
           target="_blank"
           rel="noopener noreferrer"
           className="p-2.5 rounded-xl bg-[#25D366] text-white flex items-center justify-center shadow touch-target"

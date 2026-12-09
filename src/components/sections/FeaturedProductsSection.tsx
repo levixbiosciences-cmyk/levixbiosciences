@@ -32,13 +32,13 @@ export const FeaturedProductsSection: React.FC<FeaturedProductsSectionProps> = (
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#087F8C] font-mono mb-3">
               <span className="w-6 h-[2px] bg-[#087F8C]" />
-              <span>COMMERCIAL FORMULATIONS</span>
+              <span>COMMERCIAL PRODUCTS</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0B1F33] tracking-tight font-['Manrope'] mb-2">
               Differentiated Therapeutic Brands.
             </h2>
             <p className="text-base sm:text-lg text-[#66737F] max-w-2xl">
-              Science-backed formulations designed for targeted therapeutic applications with clinical-grade bioavailability.
+              Science-backed products designed for targeted therapeutic applications with clinical-grade bioavailability.
             </p>
           </div>
 

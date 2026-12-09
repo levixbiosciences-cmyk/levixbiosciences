@@ -80,7 +80,7 @@ export const FooterMinimal: React.FC<FooterMinimalProps> = ({
             {/* Description */}
             <p className="text-xs sm:text-sm text-white/60 leading-relaxed max-w-md">
               LEVIX bio science pvt ltd develops differentiated,
-              evidence-informed pharmaceutical and therapeutic formulations
+              evidence-informed pharmaceutical and therapeutic products
               engineered with high cellular bioavailability.
             </p>
 
@@ -136,7 +136,7 @@ export const FooterMinimal: React.FC<FooterMinimalProps> = ({
               {[
                 { label: 'Home', id: 'home' },
                 { label: 'About LEVIX', id: 'about' },
-                { label: 'Formulations', id: 'formulations' },
+                { label: 'Products', id: 'formulations' },
                 { label: 'Quality Standards', id: 'quality' },
                 { label: 'Contact Us', id: 'contact' },
               ].map((link) => (

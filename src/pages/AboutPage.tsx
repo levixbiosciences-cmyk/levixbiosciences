@@ -25,7 +25,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               </span>
             </h1>
             <p className="text-base sm:text-lg text-[#B9D8D6]/85 leading-relaxed">
-              LEVIX Biosciences Pvt Ltd, a subsidiary of parent company Levix Pharma (established in 2022), is a dedicated healthcare and specialized formulations company based in Kolathur, Chennai. We blend pharmaceutical rigor with modern bioactive delivery platforms to deliver measurable clinical results.
+              LEVIX Biosciences Pvt Ltd, a subsidiary of parent company Levix Pharma (established in 2022), is a dedicated healthcare and specialized products company based in Kolathur, Chennai. We blend pharmaceutical rigor with modern bioactive delivery platforms to deliver measurable clinical results.
             </p>
           </div>
         </div>
@@ -61,7 +61,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             </div>
             <h3 className="text-xl font-bold text-[#0B1F33] font-['Manrope']">Our National Reach</h3>
             <p className="text-sm text-[#66737F] leading-relaxed">
-              Headquartered in Kolathur, Chennai, Tamil Nadu, serving healthcare professionals and patients across India with WHO-GMP compliant, high-efficacy formulations.
+              Headquartered in Kolathur, Chennai, Tamil Nadu, serving healthcare professionals and patients across India with WHO-GMP compliant, high-efficacy products.
             </p>
           </div>
 

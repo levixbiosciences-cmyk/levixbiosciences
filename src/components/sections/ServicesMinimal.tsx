@@ -32,7 +32,7 @@ export const ServicesMinimal: React.FC<ServicesMinimalProps> = ({
         'Proprietary formulation engineering focusing on ischemic penumbra microvascular recovery, mitochondrial bioenergetics, and nucleotide-driven peripheral nerve regeneration.',
       highlights: [
         'Lipid-BioActive Matrix Delivery',
-        'Dual Neuro-Targeted Formulations',
+        'Dual Neuro-Targeted Products',
         'Verified Biological Target Pathways',
       ],
       badge: 'Flagship R&D',
@@ -177,7 +177,7 @@ export const ServicesMinimal: React.FC<ServicesMinimalProps> = ({
               <span>Direct Partnership Inquiries</span>
             </div>
             <h4 className="text-xl sm:text-2xl font-serif font-bold text-white">
-              Interested in Institutional Supply or Contract Formulations?
+              Interested in Institutional Supply or Contract Products?
             </h4>
             <p className="text-xs sm:text-sm text-white/70 mt-1.5 leading-relaxed">
               Connect with our Chennai corporate medical affairs team for monograph specifications, formulation dossiers, or bulk pricing terms.

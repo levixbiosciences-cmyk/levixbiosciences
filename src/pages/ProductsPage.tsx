@@ -57,7 +57,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
               <span className="text-[#B9D8D6]">Therapeutic Brands.</span>
             </h1>
             <p className="text-base sm:text-lg text-[#B9D8D6]/85 leading-relaxed">
-              Explore our evidence-informed formulations engineered with patented bioavailability platforms across neurology, cardiovascular medicine, endocrinology, and nephrology.
+              Explore our evidence-informed products engineered with patented bioavailability platforms across neurology, cardiovascular medicine, endocrinology, and nephrology.
             </p>
           </div>
         </div>
@@ -133,7 +133,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
         {filteredProducts.length === 0 ? (
           <div className="text-center py-16 bg-white rounded-3xl border border-[#E2E8F0] p-8">
             <Pill className="w-12 h-12 text-[#66737F] mx-auto mb-3 opacity-50" />
-            <h3 className="text-lg font-bold text-[#0B1F33]">No matching formulations found</h3>
+            <h3 className="text-lg font-bold text-[#0B1F33]">No matching products found</h3>
             <p className="text-sm text-[#66737F] mt-1">Try resetting your search query or therapeutic filters.</p>
           </div>
         ) : (

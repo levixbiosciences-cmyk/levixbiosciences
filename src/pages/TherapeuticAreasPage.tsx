@@ -182,7 +182,7 @@ export const TherapeuticAreasPage: React.FC<TherapeuticAreasPageProps> = ({
                   <div className="p-5 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-3">
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-mono font-bold uppercase text-[#0B1F33]">
-                        Available Formulations
+                        Available Products
                       </span>
                       <span className="text-xs font-mono text-[#087F8C]">
                         {areaProducts.length} Product{areaProducts.length > 1 ? 's' : ''}
@@ -190,7 +190,7 @@ export const TherapeuticAreasPage: React.FC<TherapeuticAreasPageProps> = ({
                     </div>
 
                     {areaProducts.length === 0 ? (
-                      <p className="text-xs text-[#66737F]">Formulations in Phase II/III clinical pipeline.</p>
+                      <p className="text-xs text-[#66737F]">Products in Phase II/III clinical pipeline.</p>
                     ) : (
                       <div className="space-y-2">
                         {areaProducts.map(p => (

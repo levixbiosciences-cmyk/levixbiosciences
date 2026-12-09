@@ -85,7 +85,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navItems = [
     { label: 'Home', id: 'home' },
     { label: 'About Us', id: 'about' },
-    { label: 'Formulations', id: 'formulations' },
+    { label: 'Products', id: 'formulations' },
     { label: 'Quality Standards', id: 'quality' },
     { label: 'Services', id: 'services' },
     { label: 'Contact Us', id: 'contact' },
